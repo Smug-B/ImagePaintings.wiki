@@ -1,6 +1,8 @@
 **What is the Image Paintings mod?**
 
-It's a mod that simply takes allows the conversion of an image from a given URL into an in-game painting item for decoration purposes.
+![image](https://user-images.githubusercontent.com/43657791/174915293-28443071-2d6d-41c4-92d7-346f60546367.png)
+
+It's a mod that simply takes allows the conversion of an image from a given URL into an in-game painting item for decoration purposes. The image above is an example of what the mod is capable of.
 
 **How do I use this mod?**
 
