@@ -1,17 +1,39 @@
-**What is the Image Paintings mod?**
+# Image Paintings
 
-![image](https://user-images.githubusercontent.com/43657791/174915293-28443071-2d6d-41c4-92d7-346f60546367.png)
+## What is "Image Paintings"?
+Simply put, Image Paintings is a mod that allows anyone to import images into their Terraria world as placeable objects. Players have the option to import paintings as tiles ( legacy variant ) or as "entities".
 
-It's a mod that simply takes allows the conversion of an image from a given URL into an in-game painting item for decoration purposes. The image above is an example of what the mod is capable of.
+Tile paintings function as non-solid tiles, limiting where they can be placed: on open walled surfaces. On the other hand, entity paintings can be placed anywhere with no restrictions.
 
-**How do I use this mod?**
+Tile paintings can be broken with a pickaxe whereas entity **paintings must be broken with a 'painting hammer', craft-able through assembling 5 pieces of wood anywhere.**
 
-Through the command **/painting URL xDimension yDimension**. This should give you an 'Image Painting' item that you can place on walls.
-Note, URL needs to link to an image ( supported extensions include .png and .jpeg ) and not some proxy; xDimension and yDimension expects whole integers from 1 to 50.
+## How do I use the mod?
+The command: "/paintingUI" brings up a small user interface where you can input the data of a painting and generate said painting. 
 
-Here is an example of proper command usage:
-![image](https://user-images.githubusercontent.com/43657791/174682531-854d455c-09ec-4304-9c7a-36098553b187.png)
+A brief explanation of what every parameter does is contained within the 'READ ME' box.
 
-**Common Issues**
+The 'READ ME' box also auto-updates in situations where an input is not of the expected type, it'll specify what is expected.
 
-- Sometimes your image won't load. Before panicking, verify that your URL does not link to an embed for the image, but rather the actual image content. This can be verified through pasting your URL into a web browser, it shouldn't display anything other than the image itself.
+***
+
+In case the UI does not work, players also have the option of using the "/painting" and "/paintingLegacy" command to spawn their respective paintings. 
+The parameters for both commands are the same:
+/painting <image url> <X Size> <Y Size> <OPTIONAL: Frame Duration> <OPTIONAL: Resolution X Size> <OPTIONAL: Resolution Y Size>"
+
+*X and Y Size are both in tiles and only accepts whole numbers between 1 and 50
+
+**Frame duration also expects a whole number, the parameter specifies how many ticks should be spent on each frame. In order for very small values to function as expected, you'll need to toggle alternative draw found in the mod configs.
+
+***Resolution X and Y Size specifies the resolution of the imported image in pixels. It is HIGHLY recommended to downscale and reuse resolution, so the same image is not loaded into memory more times than needed.
+
+## What formats do paintings support?
+Image Paintings currently only support images formatted as PNGs, JPGs ( or JPEG ), and GIFs.
+
+The mod, before attempting to load images, does a simple check on the url's extension. URLs that don't end with the extensions: ".png", ".jpg", ".jpeg", or ".gif" are ignored.
+
+*GIFs are currently only supported on Windows.
+
+## Why can't I load paintings? It say's I'm offline even though I'm not?
+Before loading paintings, the mod does a connectivity check through sending a ping to Google. If this fails, then, by default, the mod assumes you're offline and does not attempt to download the necessary data to generate said painting as to prevent a possible crash.
+
+However, this connectivity check is configurable and can be disabled through the mod configs.
